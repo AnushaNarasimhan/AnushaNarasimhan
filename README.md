@@ -46,10 +46,10 @@ Partner with HR, marketing and customer-experience stakeholders to map existing 
 
 ## Stack
 
-**AI** — Vertex AI, RAG, structured outputs, evals and LLM-as-judge, MCP, human-in-the-loop design
-**Data** — BigQuery, Airflow, Kafka, PySpark, SQL, batch and streaming ETL
-**Platform** — GCP, AWS, Python, FastAPI, Node.js, React, Java, Docker, Jenkins, Terraform
-**Quality** — Cucumber/Gherkin BDD, prompt-injection testing, CI/CD quality gates, test-data design
+- **AI** — Vertex AI, RAG, structured outputs, evals and LLM-as-judge, MCP, human-in-the-loop design
+- **Data** — BigQuery, Airflow, Kafka, PySpark, SQL, batch and streaming ETL
+- **Platform** — GCP, AWS, Python, FastAPI, Node.js, React, Java, Docker, Jenkins, Terraform
+- **Quality** — Cucumber/Gherkin BDD, prompt-injection testing, CI/CD quality gates, test-data design
 
 ---
 
