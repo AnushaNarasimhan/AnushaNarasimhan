@@ -4,7 +4,7 @@
 
 I build AI systems that hold up after the demo: retrieval over governed data, bounded tool calls instead of open-ended model access, structured outputs, human-in-the-loop review, and evals that catch regressions before users do.
 
-14 years across backend engineering, data platforms, test automation and DevOps — and now applied AI, which is why I settle the data contract, the failure modes and the observability before I touch the prompt.
+14 years across Backend Engineering, Data Platforms, DevOps and Test Automation, with recent experience in Applied AI, which is why I settle the data contract, the failure modes and the observability before I touch the prompt.
 
 [LinkedIn](https://www.linkedin.com/in/anusha-narasimhan/) · [anushanarasimhan@yahoo.co.in](mailto:anushanarasimhan@yahoo.co.in) · [Read With Anu](https://www.readwithanu.com/)
 
@@ -30,11 +30,11 @@ The interesting part isn't the question. It's everything built around it:
 
 ## Recent work
 
-**AI transformation, Gen Digital** — AI work for non-technical teams
+**AI transformation, Gen Digital** — Applied AI for non-technical teams
 
 Partner with HR, marketing and customer-experience stakeholders to map existing workflows and decide what is worth building: options analysis, POCs and thin pilots taken through to production — design, AI-assisted full-stack build, deployment, evals, testing and maintenance. Also takes over stakeholder-built prototypes, including vibe-coded ones, and hardens them for production: reducing model cost, adding guardrails and evals, and replacing LLM calls with plain automation where an LLM was never needed.
 
-**Earlier, at Gen Digital and Symantec**
+**Earlier, at Gen Digital / NortonLifeLock / Symantec**
 
 - 100+ TB of GCP batch and streaming pipelines for Norton, Avast, Avira and LifeLock telemetry, feeding analytics for three business units and two partners
 - Java/Spring microservices for the Norton eStore, where CI/CD and test automation took release cadence from quarterly to bi-weekly
@@ -90,7 +90,7 @@ Inventor on 8 pending U.S. patent applications in AI, cybersecurity and identity
 
 ## Beyond the day job
 
-Avid reader and book reviewer. I read an eclectic mix, and all genres except horror and modern poetry are my cup of tea — although I keep making exceptions and reviewing them anyway. If you want to talk about something you're reading — or something you abandoned — consider this an open invitation. I'd love to hear from a fellow bibliophile.
+Avid reader and book reviewer. I read an eclectic mix, and all genres except horror and modern poetry are my cup of tea — although I keep making exceptions and reviewing them anyway. If you want to talk about something you're reading (or abandoned) consider this an open invitation. I'd love to hear from a fellow bibliophile.
 
 [readwithanu.com](https://www.readwithanu.com/) · [Goodreads](https://www.goodreads.com/anushanarasimhan)
 
