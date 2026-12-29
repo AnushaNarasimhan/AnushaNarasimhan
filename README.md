@@ -6,8 +6,6 @@ I build AI systems that hold up after the demo: retrieval over governed data, bo
 
 14 years across Backend Engineering, Data Platforms, DevOps and Test Automation, with recent experience in Applied AI, which is why I settle the data contract, the failure modes and the observability before I touch the prompt.
 
-[LinkedIn](https://www.linkedin.com/in/anusha-narasimhan/) · [anushanarasimhan@yahoo.co.in](mailto:anushanarasimhan@yahoo.co.in) · [Read With Anu](https://www.readwithanu.com/)
-
 ---
 
 ## Featured
